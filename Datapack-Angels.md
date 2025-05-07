@@ -21,4 +21,4 @@ The structuring of the .json file should be as follows:
 }
 ```
 
-The `"dimension":` field is optional and will default to the Overworld if not used. It only works for Vanilla dimensions like the_end and the_nether for now.
+The `"dimension":` field is optional and will default to the Overworld if not used. It only works for Vanilla dimensions like `minecraft:the_end` and `minecraft:the_nether` for now.
