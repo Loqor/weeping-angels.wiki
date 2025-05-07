@@ -5,10 +5,10 @@ Firstly, create your texture. You can easily download the textures from this rep
 Then, you will create a datapack, follow the Minecraft tutorial here: https://minecraft.wiki/w/Data_pack
 
 After you've created your datapack, you will put your texture under:
-`id/textures/entities/angels/variants`
+`textures/id/entities/angels/variants`
 
 And your .json file for the angel in:
-`id/data/entities/angel/variants`
+`data/id/entities/angel/variants`
 
 You will call the texture and the .json file the same name.
 
