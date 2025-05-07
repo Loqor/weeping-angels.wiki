@@ -4,8 +4,8 @@ Firstly, create your texture. You can easily download the textures from this rep
 
 Then, you will create a datapack, follow the Minecraft tutorial here: https://minecraft.wiki/w/Data_pack
 
-<id> = the ID for your datapack, usually something like `ait` or a 3 letter acronym or first 3 letters of your name/gamertag.
-<texture> = the actual name of the texture, like `stone_angel`.
+`<id>` = the ID for your datapack, usually something like `ait` or a 3 letter acronym or first 3 letters of your name/gamertag.
+`<texture>` = the actual name of the texture, like `stone_angel`.
 
 After you've created your datapack, you will put your texture under:
 `textures/<id>/entity/angel`
