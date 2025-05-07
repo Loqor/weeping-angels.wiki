@@ -13,10 +13,10 @@ And your .json file for the angel in:
 You will call the texture and the .json file the same name.
 
 The structuring of the .json file should be as follows:
-`{
+```{
    "id": "<id>:<name_of_angel>",
    "texture": "path/to/texture.png",
    "dimension": "minecraft:overworld"
- }`
+}```
 
 The `"dimension":` field is optional and will default to the Overworld if not used. It only works for Vanilla dimensions like the_end and the_nether for now.
